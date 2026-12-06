@@ -109,7 +109,10 @@ To provision the PostgreSQL database tables, indexes, and Row Level Security pol
 
 ## Deployment Information
 
-UniFlow is configured for zero-config production deployment on **Vercel**:
+- **Live Production URL**: https://uniflow-program-management.vercel.app
+- **GitHub Repository**: https://github.com/Yadul12/uniflow-program-management
+
+UniFlow is deployed on **Vercel** with automatic GitHub CI/CD:
 
 - **Framework Preset**: Vite
 - **Build Command**: `npm run build`
